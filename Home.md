@@ -1,9 +1,10 @@
 Bienvenido a la wiki de SVM
 
+EN CONSTRUCCION
+
+Sos bienvenido en colaborar.
+
 # Proyectos
-
-
-
 
 # Vulnerabilidades
 
