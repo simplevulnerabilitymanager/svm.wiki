@@ -18,10 +18,15 @@ _Configuracion->Services Scanners->Qualys -> Scanner Appliance_
 Ejecuta el programa **nmap** instalado localmente 
 
 **Nmap Scan (Remoto)**
+
 Ejecuta el programa **nmap** a las IP del proyecto conectandose al linux configurado en "Configuracion->Services Scanner->Nmap
+
 Remoto (Linux)
+
 IP:
+
 Usuario:
+
 Contraseña:
 
 # Reportes Tools
