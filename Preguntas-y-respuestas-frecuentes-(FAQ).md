@@ -1,5 +1,5 @@
 
-# Preguntas y respuestas frecuentes (FAQ)
+
 
 ## Que es Simple Vulnerability Manager?
 
