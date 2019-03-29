@@ -7,7 +7,7 @@ Es un programa que gestiona los proyectos de análisis de vulnerabilidades y gen
 
 
 
-## Cómo creo un proyecto nuevo?**
+## Cómo creo un proyecto nuevo?
 
 Para poder trabajar en SVM debes crear un proyecto asignándole un nombre, para realizar esto puedes hacerlo yendo al menú "**Proyectos**" luego a "**Nuevo**" y escribes un nombre de proyecto en el campo "**Proyecto**". También puedes crear un proyecto nuevo utilizando la combinación de teclas "**CTRL + N**"
 
