@@ -24,6 +24,7 @@ Para Windows 32 bits, crear el archivo "fix_excel_32bits.reg" con el siguiente c
 
 
 ---------------fix_excel_32bits.reg-----------------------
+
 `Windows Registry Editor Version 5.00`
 
 `[HKEY_CLASSES_ROOT\CLSID\{00024500-0000-0000-C000-000000000046}]`
@@ -62,6 +63,7 @@ Para Windows 32 bits, crear el archivo "fix_excel_32bits.reg" con el siguiente c
 Si tenes Windows 64 bits crea el siguiente archivo:
 
 ---------------fix_excel_64bits.reg-----------------------
+
 `Windows Registry Editor Version 5.00`
 
 `[HKEY_CLASSES_ROOT\WOW6432Node\CLSID\{00024500-0000-0000-C000-000000000046}]`
