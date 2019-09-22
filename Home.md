@@ -16,11 +16,11 @@ Para poder trabajar en SVM debes crear un proyecto asignándole un nombre, para 
 
 La contraseña por defecto es: **Ulises2k**
 
-## Me dice que Excel No se encuentra, como lo soluciono?
+## Me dice que Microsoft Excel no se encuentra, como lo soluciono?
 
-Esto se debe a un problema en la instalacion de Office 365 en la cual falta una entradas en el registro de Windows. Para solucionar esto debes crear un archivo de texto con extension .reg con el siguiente contenido y luego abrirlo para que se importe al registro de Windows.
+Esto se debe a un problema en la instalación de **Microsoft Office 365** en la cual falta una entradas en el registro de Windows. Para solucionar esto debes crear un archivo de texto con extension .reg con el siguiente contenido y luego abrirlo para que se importe al registro de Windows.
 
-Para Windows 32 bits, crear el archivo "fix_excel_32bits.reg" con el siguiente contenido
+Para Windows 32 bits, crear el archivo "**fix_excel_32bits.reg**" con el siguiente contenido
 
 
 ---------------fix_excel_32bits.reg-----------------------
