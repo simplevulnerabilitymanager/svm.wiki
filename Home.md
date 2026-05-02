@@ -20,3 +20,5 @@ La contraseña por defecto es: **Ulises2k**
 ## Documentacion
 
 [Simple Vulnerability Manager Doc](https://simplevulnerabilitymanager-svm.mintlify.app/introduction)
+
+[Simple Vulnerability Manager Doc + IA](https://deepwiki.com/simplevulnerabilitymanager/svm) 
